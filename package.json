@@ -1,0 +1,2 @@
+{ "name": "portfolio-mnaz", "version": "2.0.0", "private": true, "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --no-warnings server.js", "build": "node build-static.js" } }

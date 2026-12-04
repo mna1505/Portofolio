@@ -1,0 +1,497 @@
+{
+  "generatedAt": "2026-12-04T07:17:21.424Z",
+  "settings": {
+    "brand": "GRAPHIT//MNAZ",
+    "heroTitle": "Welcome to My Portfolio",
+    "heroTagline": "Combining logic and imagination into a miracle",
+    "heroImageLeft": "uploads/image-5d1b76d5-b9895e.png",
+    "heroImageRight": "uploads/image-36b90ff4-a66e8a.png",
+    "aboutTitle": "Who Am I?",
+    "about": "I’m Muhammad Naufal Aziz, an Informatics Engineering student who loves turning ideas into digital art and interactive experiences. With a deep curiosity for how technology and design can work together, I focus on creating visuals and interfaces that don’t just look good — but also feel right to use.\n\nMy interests revolve around UI/UX design, web development, and digital illustration. I enjoy exploring how color, motion, and structure can shape the way people connect with technology.\n\nI’m always learning — discovering new tools, experimenting with fresh ideas, and building projects that push my creativity further. My goal is simple: to grow as a designer and developer who blends logic and imagination into meaningful digital experiences.",
+    "profileImage1": "uploads/group-34-ed2b14.png",
+    "profileImage2": "uploads/gambar-nyata-1.png",
+    "cvAts": "uploads/cv---muhammad-naufal-aziz.pdf",
+    "cvKreatif": "uploads/cv-kreatif.png",
+    "email": "nopalajez15@gmail.com",
+    "footerName": "Muhammad Naufal Aziz",
+    "footerRole": "Web Developer | Graphic Designer | UI/UX Designer",
+    "footerCopy": "© 2025 Muhammad Naufal Aziz. All Rights Reserved."
+  },
+  "items": {
+    "experience": [
+      {
+        "id": 58,
+        "title": "Web Developer | Graphic Design & IT Support",
+        "org": "Store Building Sari Bumi Rejo",
+        "period": "2021 - Present",
+        "description": "1. Develop a website to digitize management and transactions for a building materials store\n2. Create promotional designs\n3. Manage the maintenance of Wi-Fi and CCTV systems",
+        "image": "uploads/image-956506ce-f60af4.jpg"
+      },
+      {
+        "id": 6,
+        "title": "Graphic Designer",
+        "org": "Sidoarjo General Election Commission",
+        "period": "2023",
+        "description": "Designed a wide range of visual campaign materials and infographics to support public awareness initiatives. Focused on creating clear, engaging, and trustworthy designs that strengthened the institution’s communication impact.",
+        "image": "uploads/kerja-1.jpeg"
+      },
+      {
+        "id": 7,
+        "title": "Graphic Design & UI/UX Design Teacher",
+        "org": "As Sakinah Islamic Junior High School",
+        "period": "2025 - Present",
+        "description": "Teaching students the fundamentals of visual communication, color harmony, and layout composition using Figma and Canva. Encouraging creativity and critical thinking through real-world design projects and hands-on learning.  Teaching how to create application designs.",
+        "image": "uploads/kerja-2.jpeg"
+      },
+      {
+        "id": 8,
+        "title": "Internet of Things Student",
+        "org": "BPVP Sidoarjo",
+        "period": "2025",
+        "description": "Learning how to integrate hardware and software in IoT systems. Developing automation, sensor-based data monitoring, and real-time control applications for smart technology environments.",
+        "image": "uploads/kerja-3.jpg"
+      },
+      {
+        "id": 9,
+        "title": "Figma for UI/UX Design Student",
+        "org": "My Skill ID Learning",
+        "period": "2025",
+        "description": "Explored the fundamentals of UI/UX design using Figma, focusing on wireframing, prototyping, and creating user-centered interfaces. Learned to balance aesthetics with usability to deliver intuitive digital experiences.",
+        "image": "uploads/kerja-4.png"
+      },
+      {
+        "id": 10,
+        "title": "Graphic Design Fundamental Student",
+        "org": "My Skill ID Learning",
+        "period": "2025",
+        "description": "Studied the core principles of graphic design including typography, color theory, and layout composition. Applied these concepts through hands-on projects to build strong design intuition and visual storytelling skills.",
+        "image": "uploads/kerja-5.png"
+      },
+      {
+        "id": 11,
+        "title": "Canva for Design Student",
+        "org": "My Skill ID Learning",
+        "period": "2025",
+        "description": "Practiced creative design composition using Canva by developing marketing materials, posters, and social media content. Focused on visual hierarchy and effective use of typography for impactful digital communication.",
+        "image": "uploads/kerja-6.png"
+      },
+      {
+        "id": 12,
+        "title": "Web 3.0 Blockchain Technology Student",
+        "org": "My Skill ID Learning",
+        "period": "2025",
+        "description": "Gaining foundational knowledge in decentralized systems, blockchain structure, and Web 3.0 principles. Exploring how distributed technologies can transform data ownership, digital identity, and online interaction.",
+        "image": "uploads/kerja-7.png"
+      },
+      {
+        "id": 13,
+        "title": "UI/UX Design Electives Participant",
+        "org": "Generation Girl Tangerang",
+        "period": "2025",
+        "description": "Participated in the \"Ignite Your Potential & Build Your Path in Tech: UI/UX Design elective session by Generation Girl.\" Recognized with a Certificate of Appreciation as the Most Innovative User Experience, demonstrating creativity, user-centered thinking, and strong design problem-solving skills.",
+        "image": "uploads/kerja-8.png"
+      }
+    ],
+    "project": [
+      {
+        "id": 14,
+        "category": "Rekayasa Perangkat Lunak",
+        "title": "Aplikasi ABISMA",
+        "subtitle": "Projek Lomba",
+        "link": "https://www.instagram.com/p/DOXxbQSCXgq/?img_index=1",
+        "image": "uploads/ig-1.png",
+        "description": ""
+      },
+      {
+        "id": 15,
+        "category": "Rekayasa Perangkat Lunak",
+        "title": "Website Family Organizer",
+        "subtitle": "Projek UAS PBO",
+        "link": "https://www.instagram.com/p/DKvvSCfhUkB/?img_index=1",
+        "image": "uploads/ig-2.png",
+        "description": ""
+      },
+      {
+        "id": 16,
+        "category": "Rekayasa Perangkat Lunak",
+        "title": "Aplikasi HANAMI",
+        "subtitle": "Projek UAS IMK",
+        "link": "https://www.instagram.com/p/DKvvSCfhUkB/?img_index=1",
+        "image": "uploads/ig-3.png",
+        "description": ""
+      },
+      {
+        "id": 17,
+        "category": "Rekayasa Perangkat Lunak",
+        "title": "Website KERJOS NYATA",
+        "subtitle": "Projek GenG",
+        "link": "https://www.instagram.com/p/DQv6IRQCfzs/?img_index=1",
+        "image": "uploads/ig-7.png",
+        "description": ""
+      },
+      {
+        "id": 18,
+        "category": "Rekayasa Perangkat Lunak",
+        "title": "Website FNB e-commerce",
+        "subtitle": "Projek UAS PBP",
+        "link": "https://www.instagram.com/p/DSxjRT0CcCr/?img_index=1",
+        "image": "uploads/ig-8.png",
+        "description": ""
+      },
+      {
+        "id": 19,
+        "category": "Rekayasa Perangkat Lunak",
+        "title": "Website Bogamanage",
+        "subtitle": "Projek UAS Basis Data",
+        "link": "https://www.instagram.com/p/DSyrPAOCaPP/?img_index=1",
+        "image": "uploads/ig-9.png",
+        "description": ""
+      },
+      {
+        "id": 56,
+        "title": "Website Toko Bangunan Sari Bumi Rejo",
+        "subtitle": "",
+        "category": "Rekayasa Perangkat Lunak",
+        "link": "https://www.instagram.com/p/DgfSvdjk46z/?img_index=1",
+        "image": "uploads/sbr-1-d6b2f1.png",
+        "description": ""
+      },
+      {
+        "id": 20,
+        "category": "Fan Art Karakter",
+        "title": "Kara dan Citra",
+        "subtitle": "PKKMB Fakultas Teknik",
+        "link": "https://www.instagram.com/p/DNSULGHpG-h/?img_index=1",
+        "image": "uploads/ig-4.png",
+        "description": ""
+      },
+      {
+        "id": 21,
+        "category": "Fan Art Karakter",
+        "title": "Meza",
+        "subtitle": "Wibunesa",
+        "link": "https://www.instagram.com/p/DMe6cAOTBHG/?img_index=1",
+        "image": "uploads/ig-5.png",
+        "description": ""
+      },
+      {
+        "id": 22,
+        "category": "Fan Art Karakter",
+        "title": "Nesa",
+        "subtitle": "Unesartir",
+        "link": "https://www.instagram.com/p/DFQHH64y-Ex/?img_index=2",
+        "image": "uploads/ig-6.jpg",
+        "description": ""
+      },
+      {
+        "id": 48,
+        "title": "Shella",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "",
+        "image": "uploads/shella-putih-4a5118.png",
+        "description": ""
+      },
+      {
+        "id": 47,
+        "title": "Febi Violetta Sastriana",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/Da0w1V5AQrF/?img_index=1",
+        "image": "uploads/unesartir-fbs-3-add8b2.png",
+        "description": ""
+      },
+      {
+        "id": 46,
+        "title": "Febriella Febriana",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/Dd17AImE6Ua/?img_index=1",
+        "image": "uploads/unesartir-feb-3f1ed7.png",
+        "description": ""
+      },
+      {
+        "id": 49,
+        "title": "Filiipo",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/DfSdHwsAclp/?img_index=1",
+        "image": "uploads/fillippo-3-dc2e91.png",
+        "description": ""
+      },
+      {
+        "id": 50,
+        "title": "Fara si Kuli Digital",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/DEYnUFRTJ1h/?img_index=1",
+        "image": "uploads/fara-putih-a91725.jpg",
+        "description": ""
+      },
+      {
+        "id": 51,
+        "title": "King Argentine",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/DM-zNm_BMxc/?img_index=1",
+        "image": "uploads/fan-art-king-argentin-putih-e2a7cb.png",
+        "description": ""
+      },
+      {
+        "id": 52,
+        "title": "Cirro (Maskot GDGOC UNESA)",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/Dfrp1PtiZZL/?img_index=1",
+        "image": "uploads/cirro-3-84584f.png",
+        "description": ""
+      },
+      {
+        "id": 53,
+        "title": "Ado",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/DEUr-ltS1Cj/?img_index=1",
+        "image": "uploads/ado-putih-5f5b48.jpg",
+        "description": ""
+      },
+      {
+        "id": 54,
+        "title": "Liyaya",
+        "subtitle": "",
+        "category": "Fan Art Karakter",
+        "link": "https://www.instagram.com/p/DEhHFN7SMKz/?img_index=1",
+        "image": "uploads/liyaya-putih-86c150.jpg",
+        "description": ""
+      },
+      {
+        "id": 55,
+        "title": "Ello Elmacife",
+        "subtitle": "",
+        "category": "Maskot",
+        "link": "https://www.instagram.com/p/DUZpm3okYbZ/?img_index=1",
+        "image": "uploads/ello-elmacife-dcbebe.png",
+        "description": ""
+      },
+      {
+        "id": 26,
+        "category": "Desain Poster",
+        "title": "Desain Poster",
+        "subtitle": "Poster Kemerdekaan",
+        "link": "",
+        "image": "uploads/ps-1.jpg",
+        "description": ""
+      },
+      {
+        "id": 27,
+        "category": "Desain Poster",
+        "title": "Desain Poster",
+        "subtitle": "Poster Penghijauan",
+        "link": "",
+        "image": "uploads/ps-2.png",
+        "description": ""
+      },
+      {
+        "id": 28,
+        "category": "Desain Poster",
+        "title": "Desain Poster",
+        "subtitle": "Poster Donasi",
+        "link": "",
+        "image": "uploads/ps-3.jpg",
+        "description": ""
+      },
+      {
+        "id": 59,
+        "title": "Desain Poster",
+        "subtitle": "Poster Toko Bangunan",
+        "category": "Desain Poster",
+        "link": "",
+        "image": "uploads/saribumi-de9d79.jpg",
+        "description": ""
+      },
+      {
+        "id": 29,
+        "title": "Computational Science",
+        "subtitle": "Bitcoin Nisab Fulfillment Analysis",
+        "category": "AI, Machine Learning & Deep Learning",
+        "link": "https://drive.google.com/file/d/131rg91HrWBWuRnd86G6XgiCr1a0OGB8e/view?usp=drive_link",
+        "image": "uploads/image-9e8e7385-34a84a.jpg",
+        "description": ""
+      },
+      {
+        "id": 30,
+        "title": "Artificial Intelligence & IoT",
+        "subtitle": "Hand Gesture Recognition & Tracking",
+        "category": "AI, Machine Learning & Deep Learning",
+        "link": "https://drive.google.com/file/d/1jHOXK9s06ny7T-xARUR2rtv1jrmFAIcy/view?usp=drive_link",
+        "image": "uploads/image-24ec6580-489cf6.jpg",
+        "description": ""
+      },
+      {
+        "id": 31,
+        "title": "Digital Image Processing",
+        "subtitle": "Comparative Analysis of Edge Detection Algorithms",
+        "category": "AI, Machine Learning & Deep Learning",
+        "link": "https://drive.google.com/file/d/1OPkckODSnE1U38JLDjLkiLRnxPnwDpXd/view?usp=drive_link",
+        "image": "uploads/image-50d49593-607a72.jpg",
+        "description": ""
+      },
+      {
+        "id": 24,
+        "category": "Desain 3D Bangunan",
+        "title": "SMK Nurul Huda",
+        "subtitle": "tampak tengah",
+        "link": "",
+        "image": "uploads/nh-2.png",
+        "description": ""
+      },
+      {
+        "id": 25,
+        "category": "Desain 3D Bangunan",
+        "title": "SMK Nurul Huda",
+        "subtitle": "tampak kanan",
+        "link": "",
+        "image": "uploads/nh-3.jpg",
+        "description": ""
+      },
+      {
+        "id": 23,
+        "category": "Desain 3D Bangunan",
+        "title": "SMK Nurul Huda",
+        "subtitle": "tampak kiri",
+        "link": "",
+        "image": "uploads/nh-1.jpg",
+        "description": ""
+      }
+    ],
+    "skill": [
+      {
+        "id": 32,
+        "name": "CorelDRAW",
+        "description": "A professional vector graphic design software for creating logos, illustrations, and layouts with precision.",
+        "icon": "uploads/apk-1.png"
+      },
+      {
+        "id": 33,
+        "name": "Figma",
+        "description": "A collaborative UI/UX design platform for building responsive interfaces and prototypes efficiently.",
+        "icon": "uploads/apk-2.png"
+      },
+      {
+        "id": 34,
+        "name": "Canva",
+        "description": "An easy-to-use graphic design tool for producing posters, social media visuals, and presentations quickly.",
+        "icon": "uploads/apk-4.png"
+      },
+      {
+        "id": 35,
+        "name": "Coohom",
+        "description": "An interior design and 3D visualization platform for creating realistic architectural renderings.",
+        "icon": "uploads/apk-5.png"
+      },
+      {
+        "id": 36,
+        "name": "CapCut",
+        "description": "A versatile video editing application for producing engaging and high-quality multimedia content.",
+        "icon": "uploads/apk-6.png"
+      },
+      {
+        "id": 37,
+        "name": "C++",
+        "description": "A powerful programming language used to build high-performance applications, system software, and game engines.",
+        "icon": "uploads/c++.png"
+      },
+      {
+        "id": 38,
+        "name": "HTML",
+        "description": "The core markup language for structuring web content and creating the foundation of modern websites.",
+        "icon": "uploads/html.png"
+      },
+      {
+        "id": 39,
+        "name": "CSS",
+        "description": "A styling language used to design responsive, visually appealing, and user-friendly web interfaces.",
+        "icon": "uploads/css.png"
+      },
+      {
+        "id": 40,
+        "name": "Javascript",
+        "description": "A dynamic programming language that adds interactivity, logic, and real-time behavior to websites.",
+        "icon": "uploads/js.png"
+      },
+      {
+        "id": 41,
+        "name": "React",
+        "description": "A modern JavaScript library for building fast, scalable, and interactive user interfaces with reusable components.",
+        "icon": "uploads/react.png"
+      },
+      {
+        "id": 42,
+        "name": "Tailwind CSS",
+        "description": "A utility-first CSS framework for rapidly building modern, responsive, and highly customizable user interfaces.",
+        "icon": "uploads/tailwind.png"
+      },
+      {
+        "id": 43,
+        "name": "Python",
+        "description": "A highly popular, versatile, and easy-to-learn high-level computer programming language.",
+        "icon": "uploads/py.png"
+      }
+    ],
+    "song": [
+      {
+        "id": 44,
+        "title": "Autumn Mood",
+        "artist": "Lo-fi Chill",
+        "file": "uploads/autumn_mods.mp3",
+        "cover": "https://i.ytimg.com/vi/Q9niH21_mac/hqdefault.jpg"
+      },
+      {
+        "id": 57,
+        "title": "We Are Empire",
+        "artist": "STARSET",
+        "file": "uploads/we-are-empire-ec6a06.mp3",
+        "cover": "uploads/screenshot-2026-12-03-223006-27bfb1.png"
+      },
+      {
+        "id": 45,
+        "title": "Remember Summer Days",
+        "artist": "Anri",
+        "file": "uploads/remember_summer.mp3",
+        "cover": "https://i.ytimg.com/vi/yHKb38-nl3U/hq720.jpg"
+      }
+    ],
+    "social": [
+      {
+        "id": 1,
+        "label": "Instagram",
+        "url": "https://www.instagram.com/graphit_mnaz/",
+        "icon": "uploads/instagram-icon-kuning-5fb0b3.svg"
+      },
+      {
+        "id": 2,
+        "label": "Facebook",
+        "url": "https://web.facebook.com/profile.php?id=100092466116969",
+        "icon": "uploads/facebook-icon-kuning-262301.svg"
+      },
+      {
+        "id": 3,
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/muhammad-naufal-aziz-a57757309/",
+        "icon": "uploads/linkedin-icon-kuning-005bde.svg"
+      },
+      {
+        "id": 4,
+        "label": "GitHub",
+        "url": "https://github.com/mna1505",
+        "icon": "uploads/github-icon-kuning-481fd9.svg"
+      },
+      {
+        "id": 5,
+        "label": "Email",
+        "url": "https://mail.google.com/mail/?view=cm&fs=1&to=nopalajez15@gmail.com&su=Halo%20Muhammad%20Naufal%20Aziz",
+        "icon": "uploads/gmail-icon-kuning-eb9eee.svg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#fffa00;--ink:#151515;--bg:#f3f3f1;--bg2:#e7e7e4;--line:#cfcfca;--muted:#6d6d6a;--danger:#c0281c;
+ --head:'Barlow Condensed','Arial Narrow',sans-serif;--body:'Barlow','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font:400 16px/1.5 var(--body);background:var(--bg);color:var(--ink);min-height:100vh}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--yellow)}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+.btn{padding:9px 20px;border:2px solid var(--ink);background:var(--yellow);font:700 18px var(--head);letter-spacing:.05em;clip-path:polygon(0 0,100% 0,100% 65%,calc(100% - 12px) 100%,0 100%)}
+.btn:hover{background:#fff}.btn.ghost{background:#fff}.btn.ghost:hover{background:var(--yellow)}
+.btn.danger{background:#fff;color:var(--danger);border-color:var(--danger)}.btn.danger:hover{background:var(--danger);color:#fff}
+.btn.sm{padding:4px 12px;font-size:16px}.btn:disabled{opacity:.5;cursor:wait}
+#login{min-height:100vh;display:grid;place-items:center;padding:24px;background:repeating-linear-gradient(135deg,var(--bg) 0 18px,var(--bg2) 18px 19px)}
+.lcard{width:min(420px,100%);background:#fff;border:2px solid var(--ink);padding:32px;border-top:12px solid var(--yellow)}
+.lcard h1{font:800 40px/1 var(--head);margin-bottom:6px}.lcard p{color:var(--muted);margin-bottom:20px}
+label{display:block;font:600 17px var(--head);letter-spacing:.04em;margin:14px 0 4px}
+input[type=text],input[type=url],input[type=password],textarea{width:100%;padding:10px 12px;border:2px solid var(--ink);background:#fff;font:inherit;border-radius:0}
+textarea{min-height:120px;resize:vertical}
+.err{color:var(--danger);font-weight:600;margin-top:12px;min-height:1.5em}
+#app{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
+.col{min-width:0}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:flex-end;gap:14px;padding:10px clamp(16px,4vw,48px);background:var(--bg);border-bottom:2px solid var(--ink)}
+.bar small{color:var(--muted);margin-right:auto}
+aside{background:var(--ink);color:#fff;padding:20px 0;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}
+aside h1{font:800 26px/1 var(--head);color:var(--yellow);padding:0 20px 18px;letter-spacing:.05em;border-bottom:1px solid #34363b}
+aside nav{display:grid;margin-top:12px}
+aside nav button{all:unset;cursor:pointer;padding:12px 20px;font:700 20px var(--head);letter-spacing:.04em;display:flex;justify-content:space-between;border-left:6px solid transparent}
+aside nav button:hover{background:#26282c}
+aside nav button[aria-current=true]{background:var(--yellow);color:#151515;border-color:#151515}
+aside nav small{font:600 15px var(--body);opacity:.7}
+aside .foot{margin-top:auto;padding:0 20px;display:grid;gap:8px}
+aside a{color:#fff}
+main{padding:32px clamp(16px,4vw,48px) 80px;max-width:980px}
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:10px;margin-bottom:24px;flex-wrap:wrap}
+.head h2{font:800 44px/1 var(--head)}
+.row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;background:#fff;border:2px solid var(--ink);border-left:10px solid var(--yellow);padding:10px 14px;margin-bottom:10px}
+.row img{width:64px;height:64px;object-fit:cover;background:var(--bg2)}.row .ph{width:64px;height:64px;background:var(--bg2);display:grid;place-items:center;font:800 24px var(--head);color:var(--muted)}
+.row b{font:700 22px/1.1 var(--head);display:block}.row small{color:var(--muted);display:block;max-width:44ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.empty{padding:40px;border:2px dashed var(--line);color:var(--muted)}
+.field{margin-bottom:6px}
+.up{display:grid;grid-template-columns:1fr auto;gap:8px}
+.prev{margin-top:8px;display:flex;gap:12px;align-items:center}.prev img{max-height:90px;max-width:160px;border:2px solid var(--ink);background:#fff}.prev audio{width:100%;max-width:300px}
+.form-actions{display:flex;gap:10px;margin-top:22px}
+dialog{margin:auto;border:3px solid var(--ink);padding:0;width:min(640px,calc(100% - 24px));max-height:92vh;background:var(--bg)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog form{padding:22px 24px 26px}dialog h3{font:800 32px var(--head);border-bottom:3px solid var(--yellow);margin-bottom:6px}
+#toast{position:fixed;right:20px;bottom:20px;background:var(--ink);color:#fff;padding:12px 20px;border-left:8px solid var(--yellow);font-weight:600;z-index:200}
+#toast.bad{border-color:var(--danger)}
+@media(max-width:760px){#app{grid-template-columns:1fr}aside{position:static;height:auto}aside nav{grid-template-columns:repeat(3,1fr)}aside nav button{font-size:17px;padding:10px}aside nav small{display:none}.row{grid-template-columns:48px 1fr}.row img,.row .ph{width:48px;height:48px}.acts{grid-column:1/-1;justify-content:flex-start}}
+</style>
+</head>
+<body>
+<section id="login" hidden>
+  <form class="lcard" id="loginForm">
+    <h1>Admin login</h1><p>Masukkan password untuk mengelola portofolio.</p>
+    <label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required autofocus>
+    <p class="err" id="loginErr" role="alert"></p>
+    <button class="btn" type="submit">Masuk</button>
+  </form>
+</section>
+<div id="app" hidden>
+  <aside><h1>MNAZ//ADMIN</h1><nav id="nav"></nav>
+    <div class="foot"><a href="/" target="_blank">Lihat website</a><button class="btn ghost sm" id="logout">Keluar</button></div></aside>
+  <div class="col">
+    <header class="bar"><small id="exportInfo">Perubahan otomatis diekspor ke public/data.json</small><button class="btn" id="exportBtn" type="button">Export Static JSON</button></header>
+    <main id="main"></main>
+  </div>
+</div>
+<dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+<div id="toast" hidden role="status"></div>
+<script src="/admin.js"></script>
+</body>
+</html>

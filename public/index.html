@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Muhammad Naufal Aziz</title>
+<meta name="description" content="Portofolio UI/UX designer, web developer, dan digital illustrator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home" id="brand">GRAPHIT//MNAZ</a>
+  <nav aria-label="Navigasi utama">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Project</a><a href="#skills">Skills</a>
+  </nav>
+  <button class="theme" id="theme" aria-label="Ganti tema terang/gelap" title="Ganti tema"><span></span></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-mark" aria-hidden="true">PORTFOLIO</div>
+  <div class="hero-slab" aria-hidden="true"></div>
+  <img id="heroL" class="hero-img l" alt="" hidden>
+  <img id="heroR" class="hero-img r" alt="" hidden>
+  <div class="hero-copy">
+    <h1 id="heroTitle"><span></span></h1>
+    <p id="heroTagline"></p>
+  </div>
+  <div class="hero-strip" aria-hidden="true"><span>UI/UX Design</span><span>Web Development</span><span>Graphic Design</span><span>Informatics Engineering</span></div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <figure class="operator">
+      <div class="frame"><img id="profile" alt="Foto profil"></div>
+      <figcaption><b id="opName">Muhammad Naufal Aziz</b><small id="opRole"></small></figcaption>
+    </figure>
+    <div class="about-body">
+      <h2 class="h-type"><span id="typing"></span><i class="cursor"></i></h2>
+      <div id="aboutText" class="prose"></div>
+      <dl class="stats" id="stats"></dl>
+      <div class="links" id="socials"></div>
+      <div class="cvs" id="cvs"></div>
+    </div>
+  </div>
+</section>
+
+<section class="media" id="music" aria-label="Pemutar musik">
+  <div class="wrap media-grid">
+    <img class="cover" id="cover" alt="Cover lagu">
+    <div class="player">
+      <p class="tag">Favorite Music</p>
+      <h3 id="songTitle">—</h3><p id="songArtist" class="muted"></p>
+      <div class="wave" id="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="bar"><input id="seek" type="range" min="0" max="100" value="0" aria-label="Posisi lagu"><span id="time">0:00 / 0:00</span></div>
+      <div class="ctrl">
+        <button id="prev" aria-label="Lagu sebelumnya">&#9198;</button>
+        <button id="play" class="play" aria-label="Putar">&#9654;</button>
+        <button id="next" aria-label="Lagu berikutnya">&#9197;</button>
+      </div>
+      <ol class="tracks" id="tracks"></ol>
+    </div>
+  </div>
+  <audio id="audio" preload="metadata"></audio>
+</section>
+
+<section id="experience" class="block">
+  <div class="wrap"><h2 class="h-sec"><em>Experience</em><span>My Experience</span></h2><div class="timeline" id="expList"></div></div>
+</section>
+
+<section id="projects" class="block alt">
+  <div class="wrap"><h2 class="h-sec"><em>Project</em><span>My Projects</span></h2>
+    <div class="tabs" id="tabs" role="tablist"></div><div class="grid" id="projList"></div></div>
+</section>
+
+<section id="skills" class="block">
+  <div class="wrap"><h2 class="h-sec"><em>Skills</em><span>My Skills</span></h2><div class="skills" id="skillList"></div></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-mark" aria-hidden="true">// MNAZ</div>
+  <div class="wrap foot-in">
+    <div><b id="fName"></b><p id="fRole"></p></div>
+    <div class="links" id="fSocials"></div>
+    <small id="fCopy"></small>
+  </div>
+</footer>
+
+<div class="lightbox" id="lb" hidden role="dialog" aria-modal="true" aria-label="Pratinjau gambar">
+  <button id="lbClose" aria-label="Tutup">&times;</button>
+  <img id="lbImg" alt=""><div class="lb-cap"><b id="lbT"></b><span id="lbS"></span><a id="lbA" target="_blank" rel="noopener" hidden>Buka proyek</a></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
